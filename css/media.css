@@ -1,0 +1,193 @@
+/* Media Queries */
+
+/* 768 - 991 */
+@media (max-width: 991px) {
+  .btn_size_md {
+    max-width: 195px;
+  }
+  .hero {
+    padding-bottom: 135px;
+    background: radial-gradient(44.07% 44.07% at 67.78% 55.93%, #555681 0%, var(--bg-color) 100%);
+  }
+  .offer {
+    max-width: 385px;
+  }
+  .offer::after {
+    top: 46%;
+    width: 46%;
+    height: 100%;
+    background-image: url('../img/raster/main-illustration-768.png');
+  }
+  .offer__title {
+    margin-bottom: 16px;
+    font-size: 50px;
+  }
+  .offer__text {
+    max-width: 345px;
+  }
+  .feature {
+    flex-direction: column;
+    align-items: flex-start;
+    row-gap: 11px;
+  }
+  .card_course_cinema::before {
+    background: #f6c055 url('../img/raster/illustration-1-768.png') var(--bg-repeat) 52% 34%;
+  }
+  .card_course_blender::before {
+    background: var(--bg-color) url('../img/raster/illustration-2-768.png') var(--bg-repeat) 64% 42%;
+  }
+  .card_course_visual::before {
+    background: #1188e4 url('../img/raster/illustration-3-768.png') var(--bg-repeat) 30% 79.5%;
+  }
+  .card_course_sculpting::before {
+    background: #6da71d url('../img/raster/illustration-4-768.png') var(--bg-repeat) 62% 16%;
+  }
+  .card__time {
+    right: 10px;
+  }
+  .card__body {
+    row-gap: 30px;
+  }
+  .card__title_course {
+    color: var(--text-color-dark);
+  }
+  .copyright-text {
+    color: #333;
+  }
+}
+
+/* 576 - 767 */
+@media (max-width: 767px) {
+  .btn_size_md {
+    max-width: 180px;
+  }
+  .logo {
+    margin-bottom: var(--gap);
+  }
+  .hero {
+    padding-top: 77px;
+    background: radial-gradient(49% 49% at 67.78% 84.57%, #555681 0%, var(--bg-color) 100%);
+  }
+  .offer::after {
+    display: none;
+  }
+  .about {
+    padding-bottom: 55px;
+  }
+  .picture {
+    padding-top: 0;
+  }
+  .card_course_cinema::before {
+    background: #f6c055 url('../img/raster/illustration-1-576.png') var(--bg-repeat) 50% 13%;
+  }
+  .card_course_blender::before {
+    background: var(--bg-color) url('../img/raster/illustration-2-576.png') var(--bg-repeat) 69% 28%;
+  }
+  .card_course_visual::before {
+    background: #1188e4 url('../img/raster/illustration-3-576.png') var(--bg-repeat) 80% 78%;
+  }
+  .card_course_sculpting::before {
+    background: #6da71d url('../img/raster/illustration-4-576.png') var(--bg-repeat) 163% 8%;
+  }
+  .card__body {
+    padding-right: 15px;
+  }
+  .card__title_course {
+    margin-bottom: 9px;
+    font-size: 18px;
+    line-height: 130%;
+  }
+  .card__text_course {
+    max-width: 180px;
+  }
+}
+
+/* 320 - 575 */
+@media (max-width: 575px) {
+  .stop-scroll {
+    overflow: hidden;
+  }
+  .section-offset {
+    padding: 50px 0;
+  }
+  .section-title {
+    font-size: 20px;
+  }
+  .btn_size_lg {
+    padding: 20px 25px;
+    max-width: 213px;
+    font-size: 16px;
+  }
+  .btn_size_md {
+    max-width: 195px;
+  }
+  .logo {
+    margin-bottom: 0;
+  }
+  .nav__list {
+    position: absolute;
+    top: 0;
+    right: -100%;
+    row-gap: 36px;
+    padding: 76px 15px 95px;
+    width: 100%;
+    height: 100vh;
+    background-color: #2f2c45;
+    visibility: hidden;
+    overflow-y: auto;
+    transition: transform var(--duration) var(--timing-function), visibility var(--duration) var(--timing-function);
+    will-change: transform;
+  }
+  .nav__link {
+    padding: 10px 0;
+  }
+  .burger {
+    display: block;
+  }
+  .nav.active .nav__list {
+    transform: translateX(-100%);
+    visibility: visible;
+  }
+  .hero {
+    padding: 50px 0;
+  }
+  .offer__title {
+    margin-bottom: 6px;
+    font-size: 30px;
+  }
+  .offer__text {
+    margin-bottom: 45px;
+    font-size: 16px;
+    line-height: 130%;
+  }
+  .section-title_about {
+    margin-bottom: 2px;
+    line-height: 130%;
+  }
+  .feature {
+    flex-direction: row;
+    align-items: center;
+  }
+  .card_course_cinema::before {
+    background: #f6c055 url('../img/raster/illustration-1-320.png') var(--bg-repeat) 56% 13%;
+  }
+  .card_course_blender::before {
+    background: var(--bg-color) url('../img/raster/illustration-2-320.png') var(--bg-repeat) 40% 28%;
+  }
+  .card_course_visual::before {
+    background: #1188e4 url('../img/raster/illustration-3-320.png') var(--bg-repeat) 72% 78%;
+  }
+  .card_course_sculpting::before {
+    background: #6da71d url('../img/raster/illustration-4-320.png') var(--bg-repeat) 83% 16%;
+  }
+  .card__body {
+    row-gap: 85px;
+    padding-right: 30px;
+  }
+  .card__title {
+    max-width: 195px;
+  }
+  .card__text_course {
+    max-width: 100%;
+  }
+}
